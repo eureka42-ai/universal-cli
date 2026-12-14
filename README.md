@@ -264,17 +264,11 @@ Professor · Eureka42<br/><sub>coautor do ASES-300/500</sub><br/>
 </td>
 </tr>
 <tr>
-<td align="center" width="50%">
+<td align="center" colspan="2">
 <img src="https://raw.githubusercontent.com/eureka42-ai/ases-cli/main/branding/references/Emblema%20Tecnol%C3%B3gico%20Eureka42%20AI%20Framework.png" alt="Emblema Eureka42" width="120"/><br/>
 <h3>Giuseppe Favato</h3>
 Professor · Eureka42<br/><sub>coautor do ASES-300/500</sub><br/>
 <a href="mailto:giuseppefavato@eureka42.org">giuseppefavato@eureka42.org</a>
-</td>
-<td align="center" width="50%">
-<img src="https://raw.githubusercontent.com/eureka42-ai/ases-cli/main/branding/references/Emblema%20Tecnol%C3%B3gico%20Eureka42%20AI%20Framework.png" alt="Emblema Eureka42" width="120"/><br/>
-<h3>Elzo Brito</h3>
-Professor · Eureka42<br/><sub>autor do <a href="https://github.com/elzobrito/ESAA-Core">ESAA</a></sub><br/>
-<a href="mailto:elzobrito@eureka42.org">elzobrito@eureka42.org</a>
 </td>
 </tr>
 </table>
